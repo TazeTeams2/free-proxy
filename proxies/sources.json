@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-11-28 21:13:02 +0630",
+  "timestamp": "2026-11-29 04:47:34 +0630",
   "per_source": {
     "MuRongPIG": 101620,
-    "proxyscrape-v2": 578,
-    "zloiuser": 131,
+    "proxyscrape-v2": 623,
+    "zloiuser": 239,
     "prxchk": 58,
-    "sunny9577": 2232,
-    "proxy4parsing": 0,
-    "proxifly-http": 5849,
-    "proxifly-all": 6737,
-    "thespeedx": 2524,
+    "sunny9577": 2242,
+    "proxy4parsing": 90,
+    "proxifly-http": 5385,
+    "proxifly-all": 6278,
+    "thespeedx": 2523,
     "jetkai": 1801,
-    "mmpx12": 440,
+    "mmpx12": 530,
     "clarketm": 400,
     "vakhov": 528,
-    "monosans": 1017,
-    "proxyscrape": 344,
+    "monosans": 1632,
+    "proxyscrape": 302,
     "roosterkid": 150,
     "shiftytr": 823,
     "geonode": 500
   },
-  "unique": 109151,
-  "sample": 9153
+  "unique": 109057,
+  "sample": 9593
 }
